@@ -1,4 +1,4 @@
-# Title: How I Finally Lost Stubborn Belly Fat After 35 – A Personal Journey That Might Help Others
+# How I Finally Lost Stubborn Belly Fat After 35 – A Personal Journey That Might Help Others
 
 **Hi everyone,**
 
